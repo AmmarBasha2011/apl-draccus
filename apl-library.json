@@ -1,0 +1,20 @@
+{
+  "name": "draccus",
+  "package": "draccus",
+  "version": "1.0.0",
+  "title": "مكتبة draccus — مكتبة draccus للغة APL للغة APL",
+  "description": "مكتبة draccus للغة APL. كلمات عربية للغة APL تلف حزمة draccus.",
+  "entry": "draccus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "draccus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "draccus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-draccus"
+}
